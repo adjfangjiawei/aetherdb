@@ -31,3 +31,5 @@ set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
 
 # Strict bottom-up topological subsystem registration (S1 .. S14)
 add_subdirectory(src/common)
+add_subdirectory(src/storage/wal)
+add_subdirectory(src/storage/pager)

@@ -6,6 +6,8 @@ add_library(aether_common_obj OBJECT
   crc32c.cpp
   decimal128.cpp
   dictionary_codec.cpp
+  fault_injection.cpp
+  fs.cpp
   hashes.cpp
   intrusive_containers.cpp
   logger.cpp
